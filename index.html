@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Task Manager</h1>
+
+    <!-- Add Task -->
+    <div class="card">
+
+      <h2>Add Task</h2>
+
+      <form id="taskForm">
+
+        <input 
+          type="text" 
+          id="taskName" 
+          placeholder="Task Name"
+          required
+        >
+
+        <textarea 
+          id="taskDesc" 
+          placeholder="Task Description"
+        ></textarea>
+
+        <button type="submit">
+          Add Task
+        </button>
+
+      </form>
+
+    </div>
+
+    <!-- Task List -->
+    <div class="card">
+
+      <h2>Your Tasks</h2>
+
+      <div class="controls">
+
+        <input 
+          type="text" 
+          id="filterInput" 
+          placeholder="Search task"
+        >
+
+        <button id="showAllBtn">
+          Show All
+        </button>
+
+      </div>
+
+      <div id="tasksList"></div>
+
+    </div>
+
+    <!-- Weather -->
+    <div class="card">
+
+      <h2>Weather</h2>
+
+      <div class="controls">
+
+        <input 
+          type="text" 
+          id="cityInput" 
+          placeholder="Enter city"
+        >
+
+        <button id="getWeatherBtn">
+          Get Weather
+        </button>
+
+      </div>
+
+      <div id="weatherResult" class="weather"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
